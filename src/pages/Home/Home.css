@@ -1,0 +1,189 @@
+/* HeroSection */
+.home-hero {
+  background-color: #f8f9fb;
+  min-height: 90vh;
+}
+
+.home-hero-badge {
+  background-color: #e8f0fe;
+  color: #1a1a2e;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.home-hero-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  color: #1a1a2e;
+}
+
+.home-hero-title-destaque {
+  color: #0d6efd;
+}
+
+.home-hero-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #6c757d;
+  line-height: 1.7;
+  max-width: 460px;
+}
+
+.home-hero-btn-primary {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.home-hero-btn-secondary {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.home-hero-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.home-hero-avatar:not(:first-child) {
+  margin-left: -8px;
+}
+
+.home-hero-alunos {
+  font-size: 13px;
+  color: #6c757d;
+  font-family: 'Inter', sans-serif;
+}
+
+.home-hero-placeholder {
+  width: 100%;
+  max-width: 460px;
+  height: 420px;
+  border-radius: 24px;
+  background-color: #e8f0fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* FeaturesSection */
+.home-features {
+  background-color: white;
+}
+
+.home-features-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #1a1a2e;
+}
+
+.home-features-subtitle {
+  max-width: 480px;
+  font-size: 15px;
+}
+
+.home-features-card {
+  border-radius: 16px;
+  border-color: #e9ecef;
+}
+
+.home-features-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: #e8f0fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-features-card-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.home-features-card-desc {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* TestimonialsSection */
+.home-testimonials {
+  background-color: #f8f9fb;
+}
+
+.home-testimonials-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #1a1a2e;
+}
+
+.home-testimonials-card {
+  border-radius: 16px;
+}
+
+.home-testimonials-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #1a1a2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.home-testimonials-name {
+  font-size: 14px;
+  color: #1a1a2e;
+}
+
+.home-testimonials-time {
+  font-size: 12px;
+}
+
+.home-testimonials-text {
+  font-size: 14px;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+/* CtaSection */
+.home-cta {
+  background-color: #1a1a2e;
+}
+
+.home-cta-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.home-cta-desc {
+  color: #adb5bd;
+  font-size: 16px;
+  max-width: 460px;
+}
+
+.home-cta-btn {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 8px;
+  color: #1a1a2e;
+}

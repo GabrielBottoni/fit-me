@@ -1,0 +1,138 @@
+.treinos-page {
+  background-color: #f8f9fb;
+  min-height: 100vh;
+}
+
+.treinos-loading {
+  min-height: 60vh;
+}
+
+/* Header */
+.treinos-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.treinos-subtitle {
+  font-size: 14px;
+}
+
+.treinos-novo-btn {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+/* Busca */
+.treinos-busca-wrap {
+  max-width: 400px;
+}
+
+.treinos-busca-icon {
+  border-radius: 10px 0 0 10px;
+  border-color: #e9ecef;
+}
+
+.treinos-busca-input {
+  border-radius: 0 10px 10px 0;
+  border-color: #e9ecef;
+  font-size: 14px;
+  box-shadow: none;
+}
+
+/* Error */
+.treinos-error {
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+/* Estado vazio */
+.treinos-empty-card {
+  border-radius: 16px;
+}
+
+.treinos-empty-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background-color: #e8f0fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.treinos-empty-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-size: 16px;
+}
+
+.treinos-empty-desc {
+  font-size: 14px;
+}
+
+.treinos-empty-btn {
+  border-radius: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/* Card de treino */
+.treinos-card {
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.treinos-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+}
+
+.treinos-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.treinos-card-nome {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a2e;
+}
+
+.treinos-card-meta {
+  font-size: 13px;
+  color: #6c757d;
+}
+
+.treinos-btn-detalhes {
+  font-size: 13px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  color: #0d6efd;
+  background-color: #e8f0fe;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+.treinos-btn-deletar {
+  font-size: 13px;
+  color: #dc3545;
+  background-color: #fff0f0;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+}

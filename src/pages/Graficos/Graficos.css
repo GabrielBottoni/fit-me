@@ -1,0 +1,145 @@
+.graficos-page {
+  background-color: #f8f9fb;
+  min-height: 100vh;
+}
+
+.graficos-loading {
+  min-height: 60vh;
+}
+
+.graficos-voltar-btn {
+  background: none;
+  border: none;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.graficos-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.graficos-subtitle {
+  font-size: 14px;
+}
+
+.graficos-error {
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+/* Cards dos gráficos */
+.graficos-card {
+  border-radius: 16px;
+}
+
+/* Ícone do header do card */
+.graficos-card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graficos-card-icon-frequencia {
+  background-color: #e8f0fe;
+}
+
+.graficos-card-icon-evolucao {
+  background-color: #f0ebff;
+}
+
+.graficos-card-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.graficos-card-subtitle {
+  font-size: 12px;
+}
+
+/* Badge de semanas */
+.graficos-semanas-badge {
+  background-color: #e8f0fe;
+  color: #0d6efd;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Estado vazio */
+.graficos-empty-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graficos-empty-icon-frequencia {
+  background-color: #e8f0fe;
+}
+
+.graficos-empty-icon-evolucao {
+  background-color: #f0ebff;
+}
+
+.graficos-empty-text {
+  font-size: 14px;
+}
+
+.graficos-criar-btn {
+  border-radius: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+
+/* Select de exercício */
+.graficos-select {
+  width: auto;
+  min-width: 200px;
+  border-radius: 10px;
+  font-size: 13px;
+  box-shadow: none;
+  font-family: 'Inter', sans-serif;
+  color: #1a1a2e;
+  border-color: #dee2e6;
+  cursor: pointer;
+}
+
+/* Mini estatísticas */
+.graficos-stat-box {
+  border-radius: 12px;
+}
+
+.graficos-stat-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #adb5bd;
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.graficos-stat-value {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0;
+}
+
+.graficos-sem-dados {
+  font-size: 14px;
+}

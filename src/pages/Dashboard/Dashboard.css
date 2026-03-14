@@ -1,0 +1,261 @@
+.dashboard-page {
+  background-color: #f8f9fb;
+  min-height: 100vh;
+}
+
+.dashboard-loading {
+  min-height: 60vh;
+}
+
+.dashboard-error {
+  font-size: 13px;
+}
+
+/* TopBar */
+.dashboard-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.dashboard-date {
+  font-size: 14px;
+}
+
+.dashboard-novo-btn {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+/* StatsCards */
+.dashboard-stat-card {
+  border-radius: 16px;
+  background-color: white;
+}
+
+.dashboard-stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-stat-badge {
+  font-size: 11px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+
+.dashboard-stat-label {
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+.dashboard-stat-value {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #1a1a2e;
+  line-height: 1;
+}
+
+.dashboard-stat-suffix {
+  font-size: 13px;
+  font-weight: 400;
+  color: #6c757d;
+}
+
+.dashboard-stat-bar-track {
+  height: 4px;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+  overflow: hidden;
+}
+
+.dashboard-stat-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+/* AtividadeSemanal */
+.dashboard-atividade-card {
+  border-radius: 16px;
+  background-color: white;
+}
+
+.dashboard-atividade-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.dashboard-atividade-badge {
+  background-color: #e8f0fe;
+  color: #0d6efd;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+/* TreinosRecentes */
+.dashboard-recentes-card {
+  border-radius: 16px;
+  background-color: white;
+}
+
+.dashboard-recentes-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.dashboard-recentes-link {
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.dashboard-recentes-empty {
+  font-size: 14px;
+}
+
+.dashboard-recentes-criar-btn {
+  border-radius: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+
+.dashboard-treino-item {
+  border-radius: 12px;
+  background-color: #f8f9fb;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dashboard-treino-item:hover {
+  background-color: #eef2ff;
+}
+
+.dashboard-treino-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-treino-nome {
+  font-size: 14px;
+  color: #1a1a2e;
+  font-family: 'Outfit', sans-serif;
+}
+
+.dashboard-treino-data {
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+.dashboard-deletar-btn {
+  font-size: 12px;
+  color: #dc3545;
+  background-color: #fff0f0;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+/* ProximoTreino */
+.dashboard-proximo-card {
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0d6efd 0%, #1a1a2e 100%);
+}
+
+.dashboard-proximo-label {
+  color: #93c5fd;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 6px;
+}
+
+.dashboard-proximo-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: white;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.dashboard-proximo-data {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+}
+
+.dashboard-proximo-btn {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 8px;
+  color: #1a1a2e;
+}
+
+/* ResumoMes */
+.dashboard-resumo-card {
+  border-radius: 16px;
+  background-color: white;
+}
+
+.dashboard-resumo-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+}
+
+.dashboard-meta-label {
+  font-size: 12px;
+  color: #6c757d;
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.dashboard-meta-valor {
+  font-size: 12px;
+  color: #1a1a2e;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+}
+
+.dashboard-meta-bar-track {
+  height: 6px;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  overflow: hidden;
+}
+
+.dashboard-meta-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.6s ease;
+}

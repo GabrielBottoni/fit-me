@@ -1,0 +1,87 @@
+.novotreino-page {
+  background-color: #f8f9fb;
+  min-height: 100vh;
+  padding-bottom: 100px;
+}
+
+.novotreino-container {
+  max-width: 600px;
+}
+
+/* Voltar */
+.novotreino-voltar-btn {
+  background: none;
+  border: none;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+/* Header */
+.novotreino-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.novotreino-subtitle {
+  font-size: 14px;
+}
+
+/* Card */
+.novotreino-card {
+  border-radius: 16px;
+}
+
+/* Ícone do card header */
+.novotreino-card-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background-color: #e8f0fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.novotreino-card-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+/* Inputs */
+.novotreino-label {
+  font-size: 13px;
+  color: #1a1a2e;
+}
+
+.novotreino-input {
+  border-radius: 10px;
+  font-size: 14px;
+  box-shadow: none;
+}
+
+/* Error */
+.novotreino-error {
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+/* Botões */
+.novotreino-btn-salvar {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+.novotreino-btn-cancelar {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 10px;
+}
